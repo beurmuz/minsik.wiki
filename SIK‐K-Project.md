@@ -4,6 +4,9 @@
 ## 서비스 소개
 > SIK-K 서비스는 아티스트 SIK-K에 대한 다양한 소식을 한 곳에서 확인할 수 있도록 제작 된 `정보 제공` 및 `아티스트 홍보`를 위한 웹 플랫폼입니다. 
 
+- 운영중인 사이트: [SIK-K](https://sik-k.netlify.app/)
+- Github: [Github Repository](https://github.com/beurmuz/minsik/)
+
 ## 기획 배경
 SNS를 사용하지 않아 SIK-K의 소식을 접하기 어려우셨나요?<br>
 `흩어져 있는 SIK-K의 다양한 소식을 한 곳에서 확인할 수 있다면 어떨까?`라는 아이디어에서 이 프로젝트를 기획하게 되었습니다.
@@ -68,6 +71,7 @@ SNS를 사용하지 않아 SIK-K의 소식을 접하기 어려우셨나요?<br>
 
 ## 서비스 운영 및 유지보수
 ### 사용자 피드백 반영
+- 매주 새로 발매된 음악 정보와 뉴스/공연 정보를 자동 반영하고자 Github Actions로 스크래핑 자동화 작업 구축 
 - Google Analytics 보고서와 사용자의 피드백을 기반으로 지속적으로 개선중
 <img width="80%" alt="Frame 64" src="https://github.com/user-attachments/assets/05391cc4-d7ab-48c1-bbe6-a5d2a21f6633">
 
