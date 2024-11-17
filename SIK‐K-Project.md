@@ -65,3 +65,23 @@ SNS를 사용하지 않아 SIK-K의 소식을 접하기 어려우셨나요?<br>
     <td colspan="2">- 최신 뉴스 10개 정보 크롤링<br>- 기사 제목 클릭 시 해당 뉴스 링크로 이동<br>- 공연 정보 최신순으로 제공<br>- 매주 오전 9시마다 뉴스/공연 정보 자동 크롤링 & 반영<br>- top 버튼</td>
   </tr>
 </table>
+
+## 서비스 운영 및 유지보수
+### 사용자 피드백 반영
+- Google Analytics 보고서와 사용자의 피드백을 기반으로 지속적으로 개선중
+<img width="80%" alt="Frame 64" src="https://github.com/user-attachments/assets/05391cc4-d7ab-48c1-bbe6-a5d2a21f6633">
+
+### 최적화
+- 이미지 포맷 변환(webp로 변환), 반응형 디자인 적용으로 렌더링 최적화
+- code splitting과 lazy-loading으로 초기 로딩 속도 개선
+
+> 전체 성능 약 30% 향상, LCP 60% 감소
+
+### 접근성, SEO 점수 향상
+- react-helmet-async로 페이지별 meta 정보를 동적으로 삽입
+- semantic 태그와 WAI-ARIA 속성을 활용
+<img width="80%" alt="Frame 74" src="https://github.com/user-attachments/assets/3daa52ca-c137-40d2-bc5c-d08b6afce596">
+
+> 모든 페이지의 접근성 및 SEO 점수를 100점 가까이로 향상
+
+
